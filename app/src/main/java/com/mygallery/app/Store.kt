@@ -88,6 +88,7 @@ class Store(ctx: Context) {
         sp.edit().putInt("slide", sec).apply()
     }
 
+    @JvmName("updateColumns")
     fun setColumns(c: Int) {
         columns = c
         sp.edit().putInt("cols", c).apply()
@@ -117,6 +118,7 @@ class Store(ctx: Context) {
         return out
     }
 
+    @JvmName("updateAlbumSort")
     fun setAlbumSort(s: Int) {
         albumSort = s
         sp.edit().putInt("asort", s).apply()
