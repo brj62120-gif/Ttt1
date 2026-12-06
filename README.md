@@ -29,4 +29,4 @@ app/src/main/java/com/mygallery/app/*.kt
 - Search: Shot types (Video, Motion photo, Selfie), People (Faces, Group photos), Expressions (Happy/Neutral/Sad)
   - মুখ চেনা ফোনের ভেতরেই হয় (ML Kit, offline)। প্রথমবার ব্যাকগ্রাউন্ডে ছবি স্ক্যান হয়।
 - Suggested: একই দিনের ছবি থেকে Collage/GIF সাজেশন
-- বাদ: Cloud sync, Shared ট্যাব, Samsung Themes/Wallpapers পেজ
+- বাদ: Cloud sync, Shared ট্যাব, Samsung Themes/Wallpapers পেজ 
